@@ -1,0 +1,10 @@
+# Ignore the uploaded media folder
+iphone_sync/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
