@@ -1,3 +1,4 @@
+[English] | [简体中文](README_CN.md)
 # A Solution for Sync Media Files to PC(Windows) without iCloud
 # iOS to PC High-Volume Media Sync
 
